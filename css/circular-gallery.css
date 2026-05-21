@@ -1,0 +1,123 @@
+.projects-stage {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  gap: 0.4rem;
+}
+
+.circular-gallery {
+  width: 100%;
+  flex: 1;
+  min-height: 300px;
+  max-height: min(46vh, 420px);
+  overflow: hidden;
+  cursor: grab;
+  border-radius: var(--radius, 10px);
+  position: relative;
+}
+
+.circular-gallery:active {
+  cursor: grabbing;
+}
+
+.circular-gallery canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.projects-hint {
+  font-size: 0.7rem;
+  color: var(--ink-muted, rgba(42, 50, 48, 0.48));
+  letter-spacing: 0.06em;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.project-detail {
+  flex-shrink: 0;
+  max-height: 36vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(42, 50, 48, 0.2) transparent;
+}
+
+.project-detail[hidden] {
+  display: none;
+}
+
+.project-detail-card {
+  position: relative;
+  border: 1px solid rgba(107, 201, 184, 0.35);
+  border-radius: var(--radius, 10px);
+  padding: 0.75rem 0.85rem 0.85rem;
+  background: var(--black-soft, rgba(255, 255, 255, 0.34));
+  backdrop-filter: blur(8px);
+  animation: detailIn 0.35s ease;
+}
+
+@keyframes detailIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.project-detail-close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.75rem;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1px solid rgba(42, 50, 48, 0.18);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.project-detail-close:hover {
+  background: rgba(42, 50, 48, 0.08);
+  color: var(--ink);
+}
+
+.project-detail-head {
+  padding-right: 2rem;
+  margin-bottom: 0.85rem;
+}
+
+.project-detail-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.panel--projects .panel-body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.panel--projects .section-intro {
+  flex-shrink: 0;
+  margin-bottom: var(--section-gap, 0.9rem);
+}
+
+@media (max-width: 768px) {
+  .circular-gallery {
+    min-height: 240px;
+    max-height: 34vh;
+  }
+
+  .project-detail {
+    max-height: 32vh;
+  }
+}

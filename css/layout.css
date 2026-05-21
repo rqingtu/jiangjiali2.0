@@ -1,0 +1,122 @@
+/* 全站统一排版规范 */
+
+:root {
+  --chrome-size: 0.65rem;
+  --chrome-track: 0.16em;
+  --content-max: 52rem;
+  --section-gap: 0.9rem;
+  --body-pad-top: 0.65rem;
+  --body-pad-bottom: 1rem;
+}
+
+.panel-chrome--head {
+  border-bottom: 1px solid var(--chrome-line);
+}
+
+.panel-chrome--foot {
+  border-top: 1px solid var(--chrome-line);
+}
+
+.panel-chrome--foot .panel-foot-copy {
+  justify-self: start;
+}
+
+.panel-chrome--foot .panel-link--center {
+  justify-self: center;
+}
+
+.panel-chrome--foot .panel-link--end {
+  justify-self: end;
+}
+
+.panel-chrome {
+  font-size: var(--chrome-size);
+  letter-spacing: var(--chrome-track);
+  color: var(--ink-soft);
+}
+
+.panel-brand {
+  color: var(--ink);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.panel-link {
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.panel-link:hover {
+  opacity: 0.7;
+  color: var(--mint);
+}
+
+.panel-meta {
+  color: var(--ink-soft);
+}
+
+.panel-body {
+  padding: var(--body-pad-top) var(--body-x) var(--body-pad-bottom);
+}
+
+.panel-content {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.section-intro {
+  margin-bottom: var(--section-gap);
+}
+
+.panel-heading + .section-desc,
+.panel-heading + .intro-lead {
+  margin-top: 0.35rem;
+}
+
+.intro-lead,
+.section-desc {
+  max-width: 40rem;
+}
+
+.panel--about .panel-content,
+.panel--projects .panel-content {
+  max-width: none;
+}
+
+.panel-body--projects .panel-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+}
+
+.panel-body--center .panel-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: min(420px, 50vh);
+}
+
+.contact-box {
+  width: 100%;
+  max-width: 26rem;
+}
+
+.panel-chrome--foot {
+  font-size: var(--chrome-size);
+}
+
+@media (max-width: 768px) {
+  .panel-chrome--foot {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+    text-align: center;
+  }
+
+  .panel-chrome--foot .panel-foot-copy,
+  .panel-chrome--foot .panel-link--center,
+  .panel-chrome--foot .panel-link--end {
+    justify-self: center;
+  }
+}

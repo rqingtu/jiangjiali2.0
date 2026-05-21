@@ -1,0 +1,76 @@
+/* 第一屏 — 主视觉（顶栏/底栏样式见 layout.css） */
+
+.panel--lois .panel-card--lois {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: transparent;
+  justify-content: space-between;
+}
+
+.panel--lois .panel-lois-center {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 0;
+  padding: 2rem 1.5rem;
+  overflow: hidden;
+}
+
+.panel--lois .lois-title {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 18vw, 11.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+  background: linear-gradient(
+    118deg,
+    #2a3230 0%,
+    #4a5c44 28%,
+    #8a7d5a 52%,
+    #3d4a42 78%,
+    #2a3230 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-transform: lowercase;
+  text-align: center;
+}
+
+.panel--lois .lois-tm {
+  font-size: 0.2em;
+  vertical-align: super;
+  margin-left: 0.06em;
+  opacity: 0.9;
+  letter-spacing: 0;
+}
+
+.panel--lois .lois-mesh-hint,
+.panel--lois .lois-scroll-hint {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+.panel--lois .lois-mesh-hint {
+  margin-top: 0.25rem;
+}
+
+.panel--lois .lois-scroll-hint {
+  margin-top: 0.15rem;
+  opacity: 0.75;
+}

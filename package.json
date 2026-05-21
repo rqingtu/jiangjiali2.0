@@ -1,0 +1,8 @@
+{
+  "name": "jiangjiali-portfolio",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "ogl": "^1.0.11"
+  }
+}

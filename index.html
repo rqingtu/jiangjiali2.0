@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="蒋佳丽 — 产品经理，专注个护与日化爆品开发，5 年全链路产品经验。"
+  />
+  <meta name="theme-color" content="#e6ece8" />
+  <meta name="color-scheme" content="light" />
+  <title>lois · 蒋佳丽 · 产品经理</title>
+
+  <!-- 字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+SC:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!--
+    样式加载顺序（勿随意调整）：
+    1. styles.css      — 变量、五屏 scroll-snap、通用组件
+    2. layout.css      — 顶栏 / 底栏 / 内容区宽度
+    3. mesh-bg.css     — 全站颗粒 mesh 背景（fixed, z-index: 0）
+    4. lois-hero.css   — 首屏 lois
+    5. circular-gallery.css — 项目屏环形画廊
+  -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/mesh-bg.css" />
+  <link rel="stylesheet" href="css/lois-hero.css" />
+  <link rel="stylesheet" href="css/circular-gallery.css" />
+</head>
+<body>
+  <!--
+    单页挂载点：内容由 js/app.js 注入
+    数据 js/data/site-data.js · 模板 js/render/ · 交互 js/features/
+  -->
+  <div id="app" class="app-root" aria-live="polite">
+    <p class="app-loading">页面加载中…</p>
+  </div>
+
+  <noscript>
+    <p style="max-width: 28rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6;">
+      本站需要启用 JavaScript。请开启后刷新，或查看
+      <a href="resume.html">简历页</a>。
+    </p>
+  </noscript>
+
+  <!-- 项目屏 WebGL 画廊（circular-gallery.js → ogl） -->
+  <script type="importmap">
+    {
+      "imports": {
+        "ogl": "https://esm.sh/ogl@1.0.11"
+      }
+    }
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
